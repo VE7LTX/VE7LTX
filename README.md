@@ -27,7 +27,7 @@ Here are some of the exciting projects I've been working on:
 
 2. **Personal AI Community**: 🌐 [Personal AI](https://community.personal.ai) is a thriving community dedicated to discussions and learning about personal AI technologies. Stay up-to-date with the latest advancements and connect with like-minded AI enthusiasts.
 
-3. **Ziggy's Training Hut**: 🎓 [Ziggy's Training Hut](https://ziggy-training.personal.ai) is a comprehensive training program and resource hub for AI enthusiasts. Dive into the world of AI and enhance your skills with Ziggy's expert guidance.
+3. **Ziggy's Training Hut**: 🎓 [Ziggy's Training Hut](https://tinyurl.com/ve7ltxlounge) is a comprehensive training program and resource hub for AI enthusiasts. Dive into the world of AI and enhance your skills with Ziggy's expert guidance.
 
 4. **EasyTrain.fun**: 🎮 [EasyTrain.fun](https://easytrain.fun) is a playful and interactive platform that gamifies the AI training process. Explore the fun side of AI while sharpening your skills and knowledge.
 
@@ -36,7 +36,7 @@ Let's connect and explore the endless possibilities of AI together! Feel free to
 
 - Twitter: [@adhdsupernerd](https://twitter.com/adhdsupernerd) 🐦
 - Website: [VE7LTX.Tech](https://ve7ltx.tech) 🌐
-- EasyTrain.AI Launch Lounge: [Join the Journey](https://ms-easytrainerlaunchlounge.personal.ai/) 🌐
-- YouTube: [Matthew Schafer](https://www.youtube.com/@MatthewSchafer) 📺
+- Website: [DM @ Personal.ai](https://tinyurl.com/ve7ltx) 🌐
+- Ziggy's Lounge: [Join the Journey](https://tinyurl.com/ve7ltxlounge) 🌐
 
 Let's make AI dreams come true! ✨🚀
