@@ -107,6 +107,7 @@ This directory provides an organized list of specialized GPT versions, each tail
 ## Connect with Me 🌐
 Let's connect and explore the endless possibilities of AI together! Feel free to reach out to me on:
 
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/matthew-schafer/) 🔗
 - Twitter: [@adhdsupernerd](https://twitter.com/adhdsupernerd) 🐦
   
 Together, we can make your tech dreams a reality! ✨🚀
