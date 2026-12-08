@@ -134,7 +134,6 @@ I am especially interested in tools that can:
 
 ## Connect With Me
 
-* **Website:** [ve7ltx.cc](https://ve7ltx.cc)
 * **LinkedIn:** [Matthew Schafer](https://www.linkedin.com/in/matthew-schafer/)
 
 ---
