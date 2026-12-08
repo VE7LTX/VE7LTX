@@ -136,9 +136,6 @@ I am especially interested in tools that can:
 
 * **Website:** [ve7ltx.cc](https://ve7ltx.cc)
 * **LinkedIn:** [Matthew Schafer](https://www.linkedin.com/in/matthew-schafer/)
-* **YouTube:** [@ve7ltx](https://www.youtube.com/@ve7ltx)
-* **TikTok:** [@ve7ltx](https://www.tiktok.com/@ve7ltx?is_from_webapp=1&sender_device=pc)
-* **Email:** [ms@ve7ltx.cc](mailto:ms@ve7ltx.cc)
 
 ---
 
