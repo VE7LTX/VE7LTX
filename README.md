@@ -1,5 +1,3 @@
-# Matthew Schafer | VE7LTX
-
 I build AI tools and improve business workflows. My background is in research operations, CRM, and radio communications. I’m also a Red Seal electrician.
 
 - **AI & automation:** Local AI agents, workflow automation, and tools that make technical knowledge easier to find and use.
